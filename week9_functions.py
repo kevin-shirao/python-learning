@@ -10,7 +10,13 @@ print(add(10, 5))
 print(add(100, 23))
 
 
-def add(a, b):
+def multiply(a, b):
     return a * b
 
-print(add(6, 7))
+print(multiply(6, 7))
+
+def is_even(n):
+    return n % 2 == 0
+
+print(is_even(10))
+print(is_even(7))
